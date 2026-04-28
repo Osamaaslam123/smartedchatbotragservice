@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Environment variables (keep .env.example)
+.env.local
+
+# Vector store files (auto-generated)
+faiss_index/
+*.faiss
+*.pkl
+
+# Uploaded PDFs (temporary)
+*.pdf
+uploads/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
